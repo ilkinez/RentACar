@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RentACar.Business/RentACar.Business.csproj" />
+  <Project Path="RentACar.ConsoleApp/RentACar.ConsoleApp.csproj" />
+  <Project Path="RentACar.Core/RentACar.Core.csproj" />
+  <Project Path="RentACar.Data/RentACar.Data.csproj" />
+</Solution>
